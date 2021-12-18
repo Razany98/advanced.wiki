@@ -17,4 +17,5 @@ The splash screen will lead the user to Login to the system, because ONLY the li
 
 ![Login](https://github.com/Razany98/advanced/blob/main/Grab%20new%20book/login.png)
 
-Homepage has a menu bar through it the user can edit student, edit book, view students, view book, and log out of the system. 
+After the admin login in the homepage will open. It has a menu bar through it the user can edit student, edit book, view students, view book, and log out of the system. 
+![Home Page](https://github.com/Razany98/advanced/blob/main/Grab%20new%20book/%D8%B5%D9%88%D8%B1%D8%A91.png)
