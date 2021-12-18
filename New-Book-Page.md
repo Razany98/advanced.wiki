@@ -1,4 +1,4 @@
-When pressing on the New Student button at the homepage, the admin can register a new student to the system.
+When pressing on the New Book button at the homepage, the admin can register a new book to the system.
 
 ![New Book Page ](https://github.com/Razany98/advanced/blob/main/Grab%20new%20book/%D9%84%D9%82%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9%202021-12-18%20231704.png)
 
